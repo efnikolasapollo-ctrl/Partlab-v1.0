@@ -1,0 +1,1182 @@
+{
+  "source": "https://github.com/docyx/pc-part-dataset",
+  "note": "Selected source rows, selected fields only; full catalog ID preserved. Not independently manufacturer verified.",
+  "files": {
+    "cpu": [
+      {
+        "id": "bulk-cpu-11ix9ai-hxzd6w",
+        "raw": {
+          "name": "AMD Ryzen 7 9800X3D",
+          "core_count": 8,
+          "boost_clock": 5.2,
+          "tdp": 120
+        }
+      },
+      {
+        "id": "bulk-cpu-pirelu-15hvxbu",
+        "raw": {
+          "name": "Intel Core i7-4790K",
+          "core_count": 4,
+          "boost_clock": 4.4,
+          "tdp": 88
+        }
+      },
+      {
+        "id": "bulk-cpu-1qyrr5l-99lfuh",
+        "raw": {
+          "name": "Intel Core i5-3570K",
+          "core_count": 4,
+          "tdp": 77
+        }
+      },
+      {
+        "id": "bulk-cpu-9e0j6f-1k11va7",
+        "raw": {
+          "name": "Intel Core i7-4960X Extreme Edition",
+          "core_count": 6,
+          "boost_clock": 4,
+          "tdp": 130
+        }
+      },
+      {
+        "id": "bulk-cpu-15iabbu-x82r4g",
+        "raw": {
+          "name": "Intel Core i5-10600K",
+          "core_count": 6,
+          "boost_clock": 4.8,
+          "tdp": 125
+        }
+      },
+      {
+        "id": "bulk-cpu-1r91pfv-1bckmwz",
+        "raw": {
+          "name": "AMD A10-7870K",
+          "core_count": 4,
+          "boost_clock": 4.1,
+          "tdp": 95
+        }
+      },
+      {
+        "id": "bulk-cpu-4ic7r0-14xdl3y",
+        "raw": {
+          "name": "Intel Pentium G640T",
+          "core_count": 2,
+          "tdp": 35
+        }
+      },
+      {
+        "id": "bulk-cpu-1y24jxi-1dl6gl4",
+        "raw": {
+          "name": "Intel Core i7-5960X",
+          "core_count": 8,
+          "boost_clock": 3.5,
+          "tdp": 140
+        }
+      },
+      {
+        "id": "bulk-cpu-f2ymu4-16anaxm",
+        "raw": {
+          "name": "AMD Athlon 240GE",
+          "core_count": 2,
+          "tdp": 35
+        }
+      },
+      {
+        "id": "bulk-cpu-1xc74ze-2n2hi6",
+        "raw": {
+          "name": "Intel Pentium G860",
+          "core_count": 2,
+          "tdp": 65
+        }
+      },
+      {
+        "id": "bulk-cpu-4aw9n0-13yngs0",
+        "raw": {
+          "name": "AMD Athlon II X2 245",
+          "core_count": 2,
+          "tdp": 65
+        }
+      },
+      {
+        "id": "bulk-cpu-agkip5-3lxl2t",
+        "raw": {
+          "name": "AMD Phenom II X4 920",
+          "core_count": 4,
+          "tdp": 125
+        }
+      }
+    ],
+    "video-card": [
+      {
+        "id": "bulk-video-card-10y05aa-k0tkvu",
+        "raw": {
+          "name": "MSI GeForce RTX 3060 Ventus 2X 12G",
+          "memory": 12,
+          "length": 235,
+          "chipset": "GeForce RTX 3060 12GB",
+          "boost_clock": 1777
+        }
+      },
+      {
+        "id": "bulk-video-card-2balb6-1qev28i",
+        "raw": {
+          "name": "PNY VCNRTX4000ADA-PB",
+          "memory": 20,
+          "length": 241,
+          "chipset": "RTX 4000 Ada Generation",
+          "boost_clock": 2175
+        }
+      },
+      {
+        "id": "bulk-video-card-1bp1hyr-1dlmgkj",
+        "raw": {
+          "name": "Asus DUAL OC V2",
+          "memory": 8,
+          "length": 269,
+          "chipset": "GeForce RTX 3060 Ti LHR",
+          "boost_clock": 1740
+        }
+      },
+      {
+        "id": "bulk-video-card-f69k18-uhte4s",
+        "raw": {
+          "name": "Asus LP BRK OC",
+          "memory": 6,
+          "length": 182,
+          "chipset": "GeForce RTX 3050 6GB",
+          "boost_clock": 1537
+        }
+      },
+      {
+        "id": "bulk-video-card-1ha23pf-1rpe4rn",
+        "raw": {
+          "name": "KFA2 (1-Click OC)",
+          "memory": 12,
+          "length": 258,
+          "chipset": "GeForce RTX 3060 12GB",
+          "boost_clock": 1792
+        }
+      },
+      {
+        "id": "bulk-video-card-1qkm7uq-1oid5xk",
+        "raw": {
+          "name": "EVGA 03G-P3-1584-AR",
+          "memory": 3,
+          "length": 266,
+          "chipset": "GeForce GTX 580"
+        }
+      },
+      {
+        "id": "bulk-video-card-1a4pdfs-cj0pri",
+        "raw": {
+          "name": "EVGA FTW ACX 2.0+",
+          "memory": 4,
+          "length": 257,
+          "chipset": "GeForce GTX 960",
+          "boost_clock": 1367
+        }
+      },
+      {
+        "id": "bulk-video-card-tdx496-1gjk9rc",
+        "raw": {
+          "name": "EVGA 02G-P4-3664-KR",
+          "memory": 2,
+          "length": 254,
+          "chipset": "GeForce GTX 660 Ti"
+        }
+      },
+      {
+        "id": "bulk-video-card-set6ka-16avy6s",
+        "raw": {
+          "name": "Asus ROG STRIX GAMING",
+          "memory": 16,
+          "length": 311,
+          "chipset": "GeForce RTX 4060 Ti",
+          "boost_clock": 2565
+        }
+      },
+      {
+        "id": "bulk-video-card-w7qirc-gdk2qq",
+        "raw": {
+          "name": "HIS Limited Edition",
+          "memory": 8,
+          "length": 283,
+          "chipset": "Radeon RX VEGA 64",
+          "boost_clock": 1546
+        }
+      },
+      {
+        "id": "bulk-video-card-d4xfj2-uu3l5s",
+        "raw": {
+          "name": "Asus ENGT430 DC SL/DI/1GD3",
+          "memory": 1,
+          "length": 185,
+          "chipset": "GeForce GT 430"
+        }
+      },
+      {
+        "id": "bulk-video-card-p5lfz7-980wqr",
+        "raw": {
+          "name": "Asus DirectCU II",
+          "memory": 2,
+          "length": 215,
+          "chipset": "Radeon R7 260X"
+        }
+      }
+    ],
+    "motherboard": [
+      {
+        "id": "bulk-motherboard-12d90w4-4ydsc2",
+        "raw": {
+          "name": "Asus PRIME B650-PLUS WIFI",
+          "socket": "AM5",
+          "form_factor": "ATX",
+          "max_memory": 192,
+          "memory_slots": 4
+        }
+      },
+      {
+        "id": "bulk-motherboard-v2le2s-1b5b0aq",
+        "raw": {
+          "name": "MSI B550M-A PRO",
+          "socket": "AM4",
+          "form_factor": "Micro ATX",
+          "max_memory": 64,
+          "memory_slots": 2
+        }
+      },
+      {
+        "id": "bulk-motherboard-z6fegz-8nbjob",
+        "raw": {
+          "name": "Gigabyte B860 DS3H WIFI6E",
+          "socket": "LGA1851",
+          "form_factor": "ATX",
+          "max_memory": 256,
+          "memory_slots": 4
+        }
+      },
+      {
+        "id": "bulk-motherboard-jk2a0o-n1zw88",
+        "raw": {
+          "name": "MSI B350M MORTAR",
+          "socket": "AM4",
+          "form_factor": "Micro ATX",
+          "max_memory": 64,
+          "memory_slots": 4
+        }
+      },
+      {
+        "id": "bulk-motherboard-8dg7b6-1bhzcho",
+        "raw": {
+          "name": "ASRock Z390 Phantom Gaming-ITX/ac",
+          "socket": "LGA1151",
+          "form_factor": "Mini ITX",
+          "max_memory": 64,
+          "memory_slots": 2
+        }
+      },
+      {
+        "id": "bulk-motherboard-pkl95w-wv20z6",
+        "raw": {
+          "name": "Gigabyte GA-A320MA-M.2 (rev. 1.0)",
+          "socket": "AM4",
+          "form_factor": "Micro ATX",
+          "max_memory": 64,
+          "memory_slots": 4
+        }
+      },
+      {
+        "id": "bulk-motherboard-1836e43-142fdp7",
+        "raw": {
+          "name": "Asus P8P67 Deluxe",
+          "socket": "LGA1155",
+          "form_factor": "ATX",
+          "max_memory": 32,
+          "memory_slots": 4
+        }
+      },
+      {
+        "id": "bulk-motherboard-jukbwe-e5t86u",
+        "raw": {
+          "name": "Biostar B45M2",
+          "socket": "AM4",
+          "form_factor": "Micro ATX",
+          "max_memory": 32,
+          "memory_slots": 2
+        }
+      },
+      {
+        "id": "bulk-motherboard-3cbp5s-1hloyak",
+        "raw": {
+          "name": "MSI 760GM-E51",
+          "socket": "AM3",
+          "form_factor": "Micro ATX",
+          "max_memory": 16,
+          "memory_slots": 4
+        }
+      },
+      {
+        "id": "bulk-motherboard-181wupv-hs7mlv",
+        "raw": {
+          "name": "Asus PRIME B760M-F WIFI",
+          "socket": "LGA1700",
+          "form_factor": "Micro ATX",
+          "max_memory": 96,
+          "memory_slots": 2
+        }
+      },
+      {
+        "id": "bulk-motherboard-yhnl0y-1k0ijo8",
+        "raw": {
+          "name": "MSI Z68A-GD80 (G3)",
+          "socket": "LGA1155",
+          "form_factor": "ATX",
+          "max_memory": 32,
+          "memory_slots": 4
+        }
+      },
+      {
+        "id": "bulk-motherboard-1htqar3-18adf3",
+        "raw": {
+          "name": "Jetway HI08",
+          "socket": "LGA1155",
+          "form_factor": "ATX",
+          "max_memory": 16,
+          "memory_slots": 4
+        }
+      }
+    ],
+    "memory": [
+      {
+        "id": "bulk-memory-1tv36o0-plxfbw",
+        "raw": {
+          "name": "Corsair Vengeance RGB 32 GB",
+          "speed": [
+            5,
+            6000
+          ],
+          "modules": [
+            2,
+            16
+          ],
+          "cas_latency": 36
+        }
+      },
+      {
+        "id": "bulk-memory-17ls4o6-qvytni",
+        "raw": {
+          "name": "G.Skill Trident Z RGB 8 GB",
+          "speed": [
+            4,
+            3200
+          ],
+          "modules": [
+            1,
+            8
+          ],
+          "cas_latency": 16
+        }
+      },
+      {
+        "id": "bulk-memory-1hgr5i3-dvcocb",
+        "raw": {
+          "name": "Samsung MV-3V4G3D/US 8 GB",
+          "speed": [
+            3,
+            1600
+          ],
+          "modules": [
+            2,
+            4
+          ],
+          "cas_latency": 11
+        }
+      },
+      {
+        "id": "bulk-memory-q9uz73-1yrkudb",
+        "raw": {
+          "name": "Crucial CT2K4G4DFS8213 8 GB",
+          "speed": [
+            4,
+            2133
+          ],
+          "modules": [
+            2,
+            4
+          ],
+          "cas_latency": 15
+        }
+      },
+      {
+        "id": "bulk-memory-1jquvv3-1yvmt3r",
+        "raw": {
+          "name": "G.Skill Ripjaws V 16 GB",
+          "speed": [
+            4,
+            2800
+          ],
+          "modules": [
+            2,
+            8
+          ],
+          "cas_latency": 15
+        }
+      },
+      {
+        "id": "bulk-memory-k1idgo-15dly7m",
+        "raw": {
+          "name": "G.Skill Ripjaws 8 GB",
+          "speed": [
+            3,
+            1600
+          ],
+          "modules": [
+            1,
+            8
+          ],
+          "cas_latency": 9
+        }
+      },
+      {
+        "id": "bulk-memory-n8s8ui-mscgjc",
+        "raw": {
+          "name": "TEAMGROUP T-Force Delta TUF Gaming Alliance RGB 8 GB",
+          "speed": [
+            4,
+            3200
+          ],
+          "modules": [
+            1,
+            8
+          ],
+          "cas_latency": 16
+        }
+      },
+      {
+        "id": "bulk-memory-m5g2qx-z3qpvx",
+        "raw": {
+          "name": "Mushkin 991555 2 GB",
+          "speed": [
+            2,
+            667
+          ],
+          "modules": [
+            1,
+            2
+          ],
+          "cas_latency": 5
+        }
+      },
+      {
+        "id": "bulk-memory-10i726t-1mwu6nx",
+        "raw": {
+          "name": "Kingston KVR16R11S4K4/32 32 GB",
+          "speed": [
+            3,
+            1600
+          ],
+          "modules": [
+            4,
+            8
+          ],
+          "cas_latency": 11
+        }
+      },
+      {
+        "id": "bulk-memory-7txpdj-k8ibnz",
+        "raw": {
+          "name": "Panram PSD31600C118GVS 8 GB",
+          "speed": [
+            3,
+            1600
+          ],
+          "modules": [
+            1,
+            8
+          ],
+          "cas_latency": 11
+        }
+      },
+      {
+        "id": "bulk-memory-7naydh-16bzcu1",
+        "raw": {
+          "name": "Kingston HyperX Predator RGB 8 GB",
+          "speed": [
+            4,
+            3000
+          ],
+          "modules": [
+            1,
+            8
+          ],
+          "cas_latency": 15
+        }
+      },
+      {
+        "id": "bulk-memory-yztga1-18p6ltx",
+        "raw": {
+          "name": "Silicon Power SP064GBSFU320F21 64 GB",
+          "speed": [
+            4,
+            3200
+          ],
+          "modules": [
+            2,
+            32
+          ],
+          "cas_latency": 22
+        }
+      }
+    ],
+    "case-fan": [
+      {
+        "id": "bulk-case-fan-n6jtd5-1xe7pu5",
+        "raw": {
+          "name": "Lian Li Uni Fan SL-Infinity 3-Pack",
+          "size": 120,
+          "airflow": [
+            0,
+            61.3
+          ],
+          "noise_level": [
+            0,
+            29
+          ],
+          "pwm": true
+        }
+      },
+      {
+        "id": "bulk-case-fan-1o051h1-5ubd45",
+        "raw": {
+          "name": "Phanteks PH-F140D30R 3-Pack",
+          "size": 140,
+          "rpm": [
+            250,
+            1800
+          ],
+          "airflow": 71.76,
+          "noise_level": 32.1,
+          "pwm": true
+        }
+      },
+      {
+        "id": "bulk-case-fan-8ws1kr-z0854r",
+        "raw": {
+          "name": "Thermalright TL-M12QW X3 3-Pack",
+          "size": 120,
+          "rpm": 2000,
+          "airflow": 68.9,
+          "noise_level": 28.2,
+          "pwm": true
+        }
+      },
+      {
+        "id": "bulk-case-fan-hoel2f-wgofjz",
+        "raw": {
+          "name": "Corsair iCUE AF140 RGB ELITE 2-Pack",
+          "size": 140,
+          "rpm": [
+            500,
+            1700
+          ],
+          "airflow": [
+            19.5,
+            89
+          ],
+          "noise_level": [
+            5,
+            33.8
+          ],
+          "pwm": true
+        }
+      },
+      {
+        "id": "bulk-case-fan-137e84n-4r59u7",
+        "raw": {
+          "name": "Corsair iCUE SP140 RGB ELITE 2-Pack",
+          "size": 140,
+          "rpm": [
+            405,
+            1200
+          ],
+          "pwm": true
+        }
+      },
+      {
+        "id": "bulk-case-fan-1p1mns-6k1dw8",
+        "raw": {
+          "name": "Cougar VORTEX VK120 3-Pack",
+          "size": 120,
+          "rpm": [
+            600,
+            1500
+          ],
+          "airflow": 48.98,
+          "noise_level": 29.8,
+          "pwm": true
+        }
+      },
+      {
+        "id": "bulk-case-fan-1aczcpp-1n9itdt",
+        "raw": {
+          "name": "ID-COOLING TF-12025-SW",
+          "size": 120,
+          "rpm": [
+            700,
+            1800
+          ],
+          "airflow": 76.16,
+          "noise_level": [
+            15.2,
+            35.2
+          ],
+          "pwm": true
+        }
+      },
+      {
+        "id": "bulk-case-fan-1cd8zfw-1q7cz8e",
+        "raw": {
+          "name": "Alpenföhn Wing Boost 3 ARGB 3-Pack",
+          "size": 120,
+          "rpm": [
+            700,
+            1600
+          ],
+          "airflow": 54.5,
+          "noise_level": 23.5,
+          "pwm": true
+        }
+      },
+      {
+        "id": "bulk-case-fan-tb05ub-1cugli3",
+        "raw": {
+          "name": "ID-COOLING SF-12025-W",
+          "size": 120,
+          "rpm": [
+            700,
+            1500
+          ],
+          "airflow": 62,
+          "noise_level": [
+            18,
+            26.4
+          ],
+          "pwm": true
+        }
+      },
+      {
+        "id": "bulk-case-fan-1pb5d57-1n5k2tn",
+        "raw": {
+          "name": "Masscool FD08025B1M3/4",
+          "size": 80,
+          "rpm": 2700,
+          "airflow": 32.95,
+          "noise_level": 26.5,
+          "pwm": false
+        }
+      },
+      {
+        "id": "bulk-case-fan-1lnoa2s-18dv8a8",
+        "raw": {
+          "name": "Gelid Solutions Wing",
+          "size": 92,
+          "rpm": 2000,
+          "airflow": 39.79,
+          "noise_level": 22.5,
+          "pwm": false
+        }
+      },
+      {
+        "id": "bulk-case-fan-8vzf0y-29v5j4",
+        "raw": {
+          "name": "In Win AURORA 3-Pack",
+          "size": 120,
+          "rpm": [
+            800,
+            2000
+          ],
+          "airflow": [
+            40.26,
+            57.64
+          ],
+          "noise_level": [
+            23.7,
+            39.2
+          ],
+          "pwm": true
+        }
+      }
+    ],
+    "internal-hard-drive": [
+      {
+        "id": "bulk-internal-hard-drive-19hj0ii-3xnuou",
+        "raw": {
+          "name": "Samsung 990 Pro",
+          "capacity": 2000,
+          "type": "SSD",
+          "interface": "M.2 PCIe 4.0 X4",
+          "cache": 2048
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-1g1b87w-1n578uc",
+        "raw": {
+          "name": "Patriot P320",
+          "capacity": 128,
+          "type": "SSD",
+          "interface": "M.2 PCIe 3.0 X4"
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-12j6r0v-1telf2v",
+        "raw": {
+          "name": "TEAMGROUP Cardea Zero Z440 Graphene",
+          "capacity": 1000,
+          "type": "SSD",
+          "interface": "M.2 PCIe 4.0 X4"
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-97a58i-1kbryye",
+        "raw": {
+          "name": "Inland 2TB NVME PREMIUM",
+          "capacity": 2000,
+          "type": "SSD",
+          "interface": "M.2 PCIe 3.0 X4"
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-17rpl8k-169j2xm",
+        "raw": {
+          "name": "Western Digital AV-GP",
+          "capacity": 500,
+          "type": 5400,
+          "interface": "SATA 3.0 Gb/s",
+          "cache": 32
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-1bhr593-7w4g13",
+        "raw": {
+          "name": "Toshiba VX500",
+          "capacity": 1000,
+          "type": "SSD",
+          "interface": "SATA 6.0 Gb/s"
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-1uhx7ct-36c40p",
+        "raw": {
+          "name": "Seagate IronWolf Pro 125",
+          "capacity": 3840,
+          "type": "SSD",
+          "interface": "SATA 6.0 Gb/s"
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-n3vtfi-1l0s0os",
+        "raw": {
+          "name": "Western Digital RE2-GP",
+          "capacity": 1000,
+          "type": 7200,
+          "interface": "SATA 3.0 Gb/s",
+          "cache": 16
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-1mfxrhe-9drp0o",
+        "raw": {
+          "name": "Seagate Exos 7E10 4Kn",
+          "capacity": 2000,
+          "type": 7200,
+          "interface": "SATA 6.0 Gb/s",
+          "cache": 256
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-1w212kz-10yj5ej",
+        "raw": {
+          "name": "Corsair Force GT",
+          "capacity": 180,
+          "type": "SSD",
+          "interface": "SATA 6.0 Gb/s"
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-cw8ved-jm65y5",
+        "raw": {
+          "name": "TEAMGROUP Dark L3",
+          "capacity": 120,
+          "type": "SSD",
+          "interface": "SATA 6.0 Gb/s"
+        }
+      },
+      {
+        "id": "bulk-internal-hard-drive-1lkhgka-pih5se",
+        "raw": {
+          "name": "Seagate IronWolf 510",
+          "capacity": 960,
+          "type": "SSD",
+          "interface": "M.2 PCIe 3.0 X4"
+        }
+      }
+    ],
+    "power-supply": [
+      {
+        "id": "bulk-power-supply-1t6bj8a-kifyw6",
+        "raw": {
+          "name": "MSI MAG A750GL PCIE5",
+          "wattage": 750,
+          "efficiency": "gold",
+          "type": "ATX",
+          "modular": "Full"
+        }
+      },
+      {
+        "id": "bulk-power-supply-1k42m6g-1go11ii",
+        "raw": {
+          "name": "Corsair RM750x",
+          "wattage": 750,
+          "efficiency": "gold",
+          "type": "ATX",
+          "modular": "Full"
+        }
+      },
+      {
+        "id": "bulk-power-supply-i9bg3e-1dhszy",
+        "raw": {
+          "name": "1STPLAYER NGDP",
+          "wattage": 750,
+          "efficiency": "gold",
+          "type": "ATX",
+          "modular": "Full"
+        }
+      },
+      {
+        "id": "bulk-power-supply-1m6h775-18zpbo1",
+        "raw": {
+          "name": "SeaSonic M12II",
+          "wattage": 620,
+          "efficiency": "bronze",
+          "type": "ATX",
+          "modular": false
+        }
+      },
+      {
+        "id": "bulk-power-supply-1jnroyf-1mr3i9b",
+        "raw": {
+          "name": "GAMDIAS KRATOS P1 G",
+          "wattage": 750,
+          "efficiency": "gold",
+          "type": "ATX",
+          "modular": "Semi"
+        }
+      },
+      {
+        "id": "bulk-power-supply-131l8vi-1l94w9q",
+        "raw": {
+          "name": "Corsair AX650",
+          "wattage": 650,
+          "efficiency": "gold",
+          "type": "ATX",
+          "modular": "Full"
+        }
+      },
+      {
+        "id": "bulk-power-supply-1ly1q1f-11rlibf",
+        "raw": {
+          "name": "Thermaltake Smart",
+          "wattage": 730,
+          "efficiency": "plus",
+          "type": "ATX",
+          "modular": false
+        }
+      },
+      {
+        "id": "bulk-power-supply-votl43-qc5dc3",
+        "raw": {
+          "name": "Xilence XP750R10",
+          "wattage": 750,
+          "efficiency": "bronze",
+          "type": "ATX",
+          "modular": false
+        }
+      },
+      {
+        "id": "bulk-power-supply-3wytjy-1upymjo",
+        "raw": {
+          "name": "Apevia ATX-WA900W",
+          "wattage": 900,
+          "type": "ATX",
+          "modular": false
+        }
+      },
+      {
+        "id": "bulk-power-supply-aqobz0-22ikzw",
+        "raw": {
+          "name": "Segotep GF",
+          "wattage": 750,
+          "efficiency": "gold",
+          "type": "SFX",
+          "modular": "Full"
+        }
+      },
+      {
+        "id": "bulk-power-supply-asrbjp-1b8btp1",
+        "raw": {
+          "name": "Thermaltake Toughpower XT",
+          "wattage": 1375,
+          "efficiency": "gold",
+          "type": "ATX",
+          "modular": "Semi"
+        }
+      },
+      {
+        "id": "bulk-power-supply-qh3icd-o7mgg9",
+        "raw": {
+          "name": "SeaSonic SS-300SFD",
+          "wattage": 300,
+          "efficiency": "plus",
+          "type": "SFX",
+          "modular": false
+        }
+      }
+    ],
+    "case": [
+      {
+        "id": "bulk-case-1841vuw-lsq6l8",
+        "raw": {
+          "name": "Montech XR",
+          "type": "ATX Mid Tower"
+        }
+      },
+      {
+        "id": "bulk-case-5pdb4j-y3zmtn",
+        "raw": {
+          "name": "Cooler Master TD300 Mesh",
+          "type": "MicroATX Mini Tower"
+        }
+      },
+      {
+        "id": "bulk-case-195rpvy-4q4116",
+        "raw": {
+          "name": "Antec CX600M Wood ARGB",
+          "type": "MicroATX Mini Tower"
+        }
+      },
+      {
+        "id": "bulk-case-34glls-16vsq3k",
+        "raw": {
+          "name": "NZXT Noctis 450",
+          "type": "ATX Mid Tower"
+        }
+      },
+      {
+        "id": "bulk-case-1gubgb5-c7haah",
+        "raw": {
+          "name": "Thermaltake Versa H15",
+          "type": "MicroATX Mid Tower"
+        }
+      },
+      {
+        "id": "bulk-case-1tdycvx-18pwxp1",
+        "raw": {
+          "name": "NOX Hummer ZS",
+          "type": "ATX Mid Tower"
+        }
+      },
+      {
+        "id": "bulk-case-k99v6l-1e4pm9x",
+        "raw": {
+          "name": "darkFlash DLC29",
+          "type": "ATX Mid Tower"
+        }
+      },
+      {
+        "id": "bulk-case-1cw0zb6-awob1w",
+        "raw": {
+          "name": "Thermaltake Versa G2",
+          "type": "ATX Mid Tower"
+        }
+      },
+      {
+        "id": "bulk-case-ij0eor-gm88xf",
+        "raw": {
+          "name": "GameMax Crusader Mirage",
+          "type": "ATX Mid Tower"
+        }
+      },
+      {
+        "id": "bulk-case-u6qyzo-12df5y4",
+        "raw": {
+          "name": "Apevia X-QPack3",
+          "type": "MicroATX Mini Tower"
+        }
+      },
+      {
+        "id": "bulk-case-1rutcwy-qoi2hk",
+        "raw": {
+          "name": "Gigabyte GZ-KF03B",
+          "type": "ATX Mid Tower"
+        }
+      },
+      {
+        "id": "bulk-case-t5byu7-kcqa0f",
+        "raw": {
+          "name": "Aerocool DS Cube",
+          "type": "MicroATX Mini Tower"
+        }
+      }
+    ],
+    "cpu-cooler": [
+      {
+        "id": "bulk-cpu-cooler-1opqxly-4lizqa",
+        "raw": {
+          "name": "Thermalright Peerless Assassin 120 SE",
+          "rpm": 1550,
+          "noise_level": 25.6
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-1jpqnpq-145jejg",
+        "raw": {
+          "name": "Vetroo V360",
+          "rpm": [
+            800,
+            1800
+          ],
+          "noise_level": 30.8,
+          "size": 360
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-1n7ozik-1r1ulqk",
+        "raw": {
+          "name": "Corsair iCUE H150i RGB ELITE",
+          "rpm": [
+            400,
+            1850
+          ],
+          "noise_level": [
+            19,
+            35.8
+          ],
+          "size": 360
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-17w4xv3-1opzx2n",
+        "raw": {
+          "name": "Corsair H100",
+          "rpm": 1500,
+          "noise_level": [
+            18,
+            26.5
+          ],
+          "size": 240
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-x14smp-cfnf2p",
+        "raw": {
+          "name": "Lian Li GALAHAD AIO 360 RGB",
+          "rpm": [
+            800,
+            1900
+          ],
+          "size": 360
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-1hv9oxq-15tsiwm",
+        "raw": {
+          "name": "ID-COOLING FROSTFLOW+ 240 SNOW",
+          "rpm": [
+            700,
+            1500
+          ],
+          "noise_level": [
+            18,
+            26.4
+          ],
+          "size": 240
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-xnrzua-yhxlca",
+        "raw": {
+          "name": "GAMDIAS CHIONE M2",
+          "rpm": [
+            800,
+            1800
+          ],
+          "size": 240
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-x4c2f7-1455knf",
+        "raw": {
+          "name": "Jonsbo PISA A5",
+          "rpm": [
+            800,
+            1850
+          ],
+          "noise_level": 36.8
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-4a5s5x-o2empp",
+        "raw": {
+          "name": "Jonsbo CR-3000E ARGB",
+          "rpm": [
+            600,
+            1600
+          ],
+          "noise_level": [
+            22,
+            34
+          ]
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-1qg0cfh-1awtug5",
+        "raw": {
+          "name": "ID-COOLING SE-234-ARGB V2",
+          "rpm": [
+            500,
+            1500
+          ],
+          "noise_level": [
+            13.8,
+            30.5
+          ]
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-1rt1ubj-axo0xr",
+        "raw": {
+          "name": "RAIJINTEK PALLAS Red",
+          "rpm": [
+            650,
+            1400
+          ],
+          "noise_level": 28
+        }
+      },
+      {
+        "id": "bulk-cpu-cooler-gbftwh-ahn90x",
+        "raw": {
+          "name": "Logisys MC6001IM",
+          "rpm": [
+            700,
+            1200
+          ],
+          "noise_level": [
+            18.2,
+            26.7
+          ]
+        }
+      }
+    ]
+  }
+}

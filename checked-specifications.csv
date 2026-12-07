@@ -1,0 +1,665 @@
+﻿category,brand,model,field,value,source,kind,checked
+gpu,NVIDIA,RTX 4090,vram,24,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4090,watts,450,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4080 SUPER,vram,16,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4080 SUPER,watts,320,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4070 Ti SUPER,vram,16,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4070 Ti SUPER,watts,285,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4070 SUPER,vram,12,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4070 SUPER,watts,220,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4070,vram,12,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4070,watts,200,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5070 Ti 16GB,vram,16,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5070 Ti 16GB,watts,300,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5060 Ti 16GB,vram,16,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5060 Ti 16GB,watts,180,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3060 Ti,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3060 Ti,watts,200,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3070,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3070,watts,220,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3090,vram,24,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3090,watts,350,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4060,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4060,watts,115,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4080,vram,16,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4080,watts,320,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5060,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5060,watts,145,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5070,vram,12,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5070,watts,250,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5090,vram,32,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5090,watts,575,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,AMD,RX 9070 XT,vram,16,https://www.amd.com/en/products/specifications/graphics.html,manufacturer,2026-12-05
+gpu,AMD,RX 9070 XT,watts,304,https://www.amd.com/en/products/specifications/graphics.html,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5080,vram,16,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5080,watts,360,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5060 Ti 8GB,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5060 Ti 8GB,watts,180,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5050,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 5050,watts,130,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4070 Ti,vram,12,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4070 Ti,watts,285,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4060 Ti 16GB,vram,16,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 4060 Ti 8GB,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3090 Ti,vram,24,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3090 Ti,watts,450,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3080 Ti,vram,12,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3080 Ti,watts,350,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3080 12GB,vram,12,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3080 12GB,watts,350,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3080 10GB,vram,10,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3080 10GB,watts,320,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3070 Ti,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3070 Ti,watts,290,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3060 12GB,vram,12,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3060 12GB,watts,170,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3060 8GB,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3060 8GB,watts,170,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3050 8GB,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3050 8GB,watts,130,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3050 6GB,vram,6,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 3050 6GB,watts,70,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2080 Ti,vram,11,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2080 Ti,watts,260,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2080 SUPER,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2080 SUPER,watts,250,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2080,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2080,watts,225,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2070 SUPER,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2070 SUPER,watts,215,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2070,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2070,watts,185,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2060 SUPER,vram,8,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2060 SUPER,watts,175,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2060 12GB,vram,12,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2060 12GB,watts,185,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2060 6GB,vram,6,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,RTX 2060 6GB,watts,160,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1660 Ti,vram,6,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1660 Ti,watts,120,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1660 SUPER,vram,6,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1660 SUPER,watts,125,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1660,vram,6,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1660,watts,120,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1650 SUPER,vram,4,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1650 SUPER,watts,100,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1650 GDDR5,vram,4,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1650 GDDR5,watts,75,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1650 GDDR6,vram,4,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1650 GDDR6,watts,75,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1630,vram,4,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,NVIDIA,GTX 1630,watts,75,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/,manufacturer,2026-12-05
+gpu,AMD,RX 7400,vram,8,https://www.amd.com/en/products/specifications/graphics.html,manufacturer,2026-12-05
+gpu,AMD,RX 7400,watts,55,https://www.amd.com/en/products/specifications/graphics.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 9 9950X,cores,16,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 9 9950X,threads,32,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 9 9950X,boost,5.7,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 9 9950X,tdp,170,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 9 9900X,cores,12,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 9 9900X,threads,24,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 9 9900X,boost,5.6,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 9 9900X,tdp,120,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 9600X,cores,6,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 9600X,threads,12,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 9600X,boost,5.4,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 9600X,tdp,65,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 7 9700X,cores,8,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 7 9700X,threads,16,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 7 9700X,boost,5.5,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 7 9700X,tdp,65,https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 7 8700G,cores,8,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 7 8700G,threads,16,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 7 8700G,boost,5.1,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 7 8700G,tdp,65,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 7 8700G,socket,AM5,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 7 8700G,ramtype,DDR5,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8600G,cores,6,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8600G,threads,12,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8600G,boost,5,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8600G,tdp,65,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8600G,socket,AM5,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8600G,ramtype,DDR5,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8500G,cores,6,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8500G,threads,12,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8500G,boost,5,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8500G,tdp,65,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8500G,socket,AM5,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 5 8500G,ramtype,DDR5,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 3 8300G,cores,4,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 3 8300G,threads,8,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 3 8300G,boost,4.9,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 3 8300G,tdp,65,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 3 8300G,socket,AM5,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+cpu,AMD,Ryzen 3 8300G,ramtype,DDR5,https://www.amd.com/en/newsroom/press-releases/2024-1-8-amd-reveals-next-gen-desktop-processors-for-extrem.html,manufacturer,2026-12-05
+fan,Noctua,NF-A9 PWM,size,92,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A9 PWM,rpm,2000,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A9 PWM,air,46.4,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A9 PWM,noise,22.8,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A8 PWM,size,80,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A8 PWM,rpm,2200,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A8 PWM,air,32.6,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A8 PWM,noise,17.7,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-P12 redux-1700 PWM,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Noctua,NF-P12 redux-1700 PWM,rpm,1700,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Noctua,NF-P12 redux-1700 PWM,air,70.75,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Noctua,NF-P12 redux-1700 PWM,pressure,2.83,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Noctua,NF-P12 redux-1700 PWM,noise,25.1,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Cooler Master,MasterFan SF120M,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Cooler Master,MasterFan SF120M,rpm,2000,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Cooler Master,MasterFan SF120M,air,61.99,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Cooler Master,MasterFan SF120M,pressure,2.4,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Cooler Master,MasterFan SF120M,noise,22,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Akasa,Alucia SC12,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Akasa,Alucia SC12,rpm,2000,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Akasa,Alucia SC12,air,56.3,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Akasa,Alucia SC12,pressure,1.94,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Akasa,Alucia SC12,noise,33.1,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,be quiet!,Silent Wings Pro 4 (BL098),size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,be quiet!,Silent Wings Pro 4 (BL098),rpm,3000,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,be quiet!,Silent Wings Pro 4 (BL098),air,83.87,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,be quiet!,Silent Wings Pro 4 (BL098),pressure,5.31,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,be quiet!,Silent Wings Pro 4 (BL098),noise,36.9,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Thermalright,X-Silent 120,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Thermalright,X-Silent 120,rpm,1000,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Thermalright,X-Silent 120,air,36.09,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Thermalright,X-Silent 120,noise,19.6,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,ARCTIC,BioniX F120,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,ARCTIC,BioniX F120,rpm,1800,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,ARCTIC,BioniX F120,air,68.86,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,ARCTIC,BioniX F120,pressure,2.1,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,ARCTIC,BioniX F120,noise,20,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-AP123,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-AP123,rpm,1500,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-AP123,air,57,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-AP123,pressure,1.46,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-AP123,noise,23.8,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Reeven,Coldwing 12,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Reeven,Coldwing 12,rpm,1500,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Reeven,Coldwing 12,air,66.3,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Reeven,Coldwing 12,pressure,1.65,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Reeven,Coldwing 12,noise,30.4,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Reeven,Kiran,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Reeven,Kiran,rpm,1500,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Reeven,Kiran,air,64.8,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Reeven,Kiran,pressure,2.95,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Reeven,Kiran,noise,33.6,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilentiumPC,Sigma Pro 120 PWM,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilentiumPC,Sigma Pro 120 PWM,rpm,1600,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilentiumPC,Sigma Pro 120 PWM,air,46.5,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilentiumPC,Sigma Pro 120 PWM,noise,15,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilentiumPC,Sigma Pro Corona RGB 120,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilentiumPC,Sigma Pro Corona RGB 120,rpm,1500,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilentiumPC,Sigma Pro Corona RGB 120,air,33.3,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-AP121,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-AP121,rpm,1500,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-AP121,air,35.36,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-AP121,pressure,1.71,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-AP121,noise,22.4,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-FQ121,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-FQ121,rpm,1800,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-FQ121,air,67.5,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-FQ121,pressure,1.82,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,SilverStone,SST-FQ121,noise,24,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Xigmatek,XLF-F1256,size,120,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Xigmatek,XLF-F1256,rpm,1500,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Xigmatek,XLF-F1256,air,61,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Xigmatek,XLF-F1256,noise,20,https://www.hwcooling.net/en/noctua-nf-a12x25-g2-pwm-the-king-is-dead-long-live-the-king-review/2/,published manufacturer-spec table,2026-12-05
+fan,Noctua,NF-A4x10 FLX,size,40,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A4x10 FLX,rpm,4500,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A4x10 FLX,air,4.82,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A4x10 FLX,noise,17.9,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-R8 Redux 1800 PWM,size,80,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-R8 Redux 1800 PWM,rpm,1800,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-R8 Redux 1800 PWM,air,31.4,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-R8 Redux 1800 PWM,noise,17.1,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-P14s Redux 1200 PWM,size,140,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-P14s Redux 1200 PWM,rpm,1200,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-P14s Redux 1200 PWM,air,64.9,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-P14s Redux 1200 PWM,noise,19.6,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-P12 Redux 1300,size,120,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-P12 Redux 1300,rpm,1300,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-P12 Redux 1300,air,54.3,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-P12 Redux 1300,noise,19.8,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12A PWM,size,120,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12A PWM,rpm,1200,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12A PWM,air,63,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12A PWM,noise,17.8,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12B Redux 1200 PWM,size,120,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12B Redux 1200 PWM,rpm,1200,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12B Redux 1200 PWM,air,59.21,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12B Redux 1200 PWM,noise,18.1,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A14 FLX,size,140,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A14 FLX,rpm,1200,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A14 FLX,air,67.9,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A14 FLX,noise,19.2,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A6x25 PWM,size,60,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A6x25 PWM,rpm,3000,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A6x25 PWM,air,17.2,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A6x25 PWM,noise,19.3,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12A ULN,size,120,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12A ULN,rpm,800,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12A ULN,air,43.73,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-S12A ULN,noise,8.6,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A20 PWM,size,200,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A20 PWM,rpm,800,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A20 PWM,air,86.4,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A20 PWM,noise,18.1,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A6x25 FLX,size,60,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A6x25 FLX,rpm,3000,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A6x25 FLX,air,17.2,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A6x25 FLX,noise,19.3,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-F12 iPPC 3000 PWM,size,120,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-F12 iPPC 3000 PWM,rpm,3000,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-F12 iPPC 3000 PWM,air,109.8,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-F12 iPPC 3000 PWM,noise,43.5,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A9x14,size,92,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A9x14,rpm,2200,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A9x14,air,29.71,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A9x14,noise,19.9,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-F12 iPPC 2000 IP67 PWM,size,120,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-F12 iPPC 2000 IP67 PWM,rpm,2000,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-F12 iPPC 2000 IP67 PWM,air,71.7,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-F12 iPPC 2000 IP67 PWM,noise,29.7,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A4x20 PWM,size,40,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A4x20 PWM,rpm,5000,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A4x20 PWM,air,5.532,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A4x20 PWM,noise,14.9,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A15 PWM,size,140,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A15 PWM,rpm,1200,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A15 PWM,air,67.9,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A15 PWM,noise,19.2,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A14 ULN,size,140,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A14 ULN,rpm,800,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A14 ULN,air,47,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+fan,Noctua,NF-A14 ULN,noise,11.9,https://pc-tinker.com/categories/case_fan?manufacturers=Noctua,secondary catalog,2026-12-05
+ram,Kingston,FURY Beast 32GB DDR5-5200 kit,capacity,32,https://www.kingston.com/en/memory/gaming/kingston-fury-beast-ddr5-memory?dram+density=16gbit&kit=kit+of+2&speed=5200mhz&total+%28kit%29+capacity=32gb,manufacturer,2026-12-05
+ram,Kingston,FURY Beast 32GB DDR5-5200 kit,speed,5200,https://www.kingston.com/en/memory/gaming/kingston-fury-beast-ddr5-memory?dram+density=16gbit&kit=kit+of+2&speed=5200mhz&total+%28kit%29+capacity=32gb,manufacturer,2026-12-05
+ram,Kingston,FURY Beast 32GB DDR5-5200 kit,ramtype,DDR5,https://www.kingston.com/en/memory/gaming/kingston-fury-beast-ddr5-memory?dram+density=16gbit&kit=kit+of+2&speed=5200mhz&total+%28kit%29+capacity=32gb,manufacturer,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBK2-128,capacity,128,https://www.kingston.com/en/memory/search?partId=KF556C40BBK2-128,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBK2-128,speed,5600,https://www.kingston.com/en/memory/search?partId=KF556C40BBK2-128,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBK2-128,cl,40,https://www.kingston.com/en/memory/search?partId=KF556C40BBK2-128,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBK2-128,ramtype,DDR5,https://www.kingston.com/en/memory/search?partId=KF556C40BBK2-128,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBA-64,capacity,64,https://www.kingston.com/en/memory/search?partId=KF556C40BBA-64,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBA-64,speed,5600,https://www.kingston.com/en/memory/search?partId=KF556C40BBA-64,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBA-64,cl,40,https://www.kingston.com/en/memory/search?partId=KF556C40BBA-64,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBA-64,ramtype,DDR5,https://www.kingston.com/en/memory/search?partId=KF556C40BBA-64,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C30BB-8,capacity,8,https://www.kingston.com/en/memory/search/discontinuedmodels?partId=KF560C30BB-8,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C30BB-8,speed,6000,https://www.kingston.com/en/memory/search/discontinuedmodels?partId=KF560C30BB-8,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C30BB-8,cl,30,https://www.kingston.com/en/memory/search/discontinuedmodels?partId=KF560C30BB-8,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C30BB-8,ramtype,DDR5,https://www.kingston.com/en/memory/search/discontinuedmodels?partId=KF560C30BB-8,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBK2-32,capacity,32,https://www.kingston.com/en/memory/search?partId=KF556C40BBK2-32,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBK2-32,speed,5600,https://www.kingston.com/en/memory/search?partId=KF556C40BBK2-32,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBK2-32,cl,40,https://www.kingston.com/en/memory/search?partId=KF556C40BBK2-32,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF556C40BBK2-32,ramtype,DDR5,https://www.kingston.com/en/memory/search?partId=KF556C40BBK2-32,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C30BBE-8,capacity,8,https://www.kingston.com/en/memory/search?partId=KF560C30BBE-8,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C30BBE-8,speed,6000,https://www.kingston.com/en/memory/search?partId=KF560C30BBE-8,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C30BBE-8,cl,30,https://www.kingston.com/en/memory/search?partId=KF560C30BBE-8,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C30BBE-8,ramtype,DDR5,https://www.kingston.com/en/memory/search?partId=KF560C30BBE-8,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C36BBE2AK2-32,capacity,32,https://www.kingston.com/en/memory/search?partId=KF560C36BBE2AK2-32,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C36BBE2AK2-32,speed,6000,https://www.kingston.com/en/memory/search?partId=KF560C36BBE2AK2-32,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C36BBE2AK2-32,cl,36,https://www.kingston.com/en/memory/search?partId=KF560C36BBE2AK2-32,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Beast KF560C36BBE2AK2-32,ramtype,DDR5,https://www.kingston.com/en/memory/search?partId=KF560C36BBE2AK2-32,manufacturer product listing,2026-12-05
+ram,Kingston,FURY Renegade KF564C32RWAK2-64,capacity,64,https://www.kingston.com/en/memory/search/model/106282/asus-prime-x670-p-wifi-csm-motherboard,manufacturer,2026-12-05
+ram,Kingston,FURY Renegade KF564C32RWAK2-64,speed,6400,https://www.kingston.com/en/memory/search/model/106282/asus-prime-x670-p-wifi-csm-motherboard,manufacturer,2026-12-05
+ram,Kingston,FURY Renegade KF564C32RWAK2-64,cl,32,https://www.kingston.com/en/memory/search/model/106282/asus-prime-x670-p-wifi-csm-motherboard,manufacturer,2026-12-05
+ram,Kingston,FURY Renegade KF564C32RWAK2-64,ramtype,DDR5,https://www.kingston.com/en/memory/search/model/106282/asus-prime-x670-p-wifi-csm-motherboard,manufacturer,2026-12-05
+ram,Kingston,FURY Renegade KF564C32RWA-32,capacity,32,https://www.kingston.com/en/memory/search/model/106282/asus-prime-x670-p-wifi-csm-motherboard,manufacturer,2026-12-05
+ram,Kingston,FURY Renegade KF564C32RWA-32,speed,6400,https://www.kingston.com/en/memory/search/model/106282/asus-prime-x670-p-wifi-csm-motherboard,manufacturer,2026-12-05
+ram,Kingston,FURY Renegade KF564C32RWA-32,cl,32,https://www.kingston.com/en/memory/search/model/106282/asus-prime-x670-p-wifi-csm-motherboard,manufacturer,2026-12-05
+ram,Kingston,FURY Renegade KF564C32RWA-32,ramtype,DDR5,https://www.kingston.com/en/memory/search/model/106282/asus-prime-x670-p-wifi-csm-motherboard,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 2TB,capacity,2,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 2TB,read,7250,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 2TB,write,6300,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 2TB,interface,PCIe 4.0 x4 / 5.0 x2,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 1TB,capacity,1,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 1TB,read,7150,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 1TB,write,6300,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 1TB,interface,PCIe 4.0 x4 / 5.0 x2,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 4TB,capacity,4,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 4TB,read,7250,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 4TB,write,6300,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+ssd,Samsung,990 EVO Plus 4TB,interface,PCIe 4.0 x4 / 5.0 x2,https://news.samsung.com/global/samsung-launches-990-evo-plus-ssd-with-best-in-class-performance-speeds-supported-by-pcie-4-0,manufacturer,2026-12-05
+motherboard,MSI,B850 GAMING PLUS WIFI,socket,AM5,https://www.msi.com/Motherboard/B850-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B850 GAMING PLUS WIFI,chipset,B850,https://www.msi.com/Motherboard/B850-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B850 GAMING PLUS WIFI,form,ATX,https://www.msi.com/Motherboard/B850-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B850 GAMING PLUS WIFI,ramtype,DDR5,https://www.msi.com/Motherboard/B850-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860 GAMING PLUS WIFI,socket,LGA1851,https://www.msi.com/Motherboard/B860-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860 GAMING PLUS WIFI,chipset,B860,https://www.msi.com/Motherboard/B860-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860 GAMING PLUS WIFI,form,ATX,https://www.msi.com/Motherboard/B860-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860 GAMING PLUS WIFI,ramtype,DDR5,https://www.msi.com/Motherboard/B860-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860 GAMING PLUS WIFI,slots,4,https://www.msi.com/Motherboard/B860-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860 GAMING PLUS WIFI,maxram,256,https://www.msi.com/Motherboard/B860-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860M GAMING PLUS WIFI,socket,LGA1851,https://www.msi.com/Motherboard/B860M-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860M GAMING PLUS WIFI,chipset,B860,https://www.msi.com/Motherboard/B860M-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860M GAMING PLUS WIFI,form,mATX,https://www.msi.com/Motherboard/B860M-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860M GAMING PLUS WIFI,ramtype,DDR5,https://www.msi.com/Motherboard/B860M-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860M GAMING PLUS WIFI,slots,4,https://www.msi.com/Motherboard/B860M-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+motherboard,MSI,B860M GAMING PLUS WIFI,maxram,256,https://www.msi.com/Motherboard/B860M-GAMING-PLUS-WIFI/Specification,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-750 ATX 3.1,watts,750,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-750 ATX 3.1,form,ATX 3.1,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-750 ATX 3.1,rating,80+ Gold,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-750 ATX 3.1,modular,Fully modular,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-850 ATX 3.1,watts,850,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-850 ATX 3.1,form,ATX 3.1,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-850 ATX 3.1,rating,80+ Gold,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-850 ATX 3.1,modular,Fully modular,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-1000 ATX 3.1,watts,1000,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-1000 ATX 3.1,form,ATX 3.1,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-1000 ATX 3.1,rating,80+ Gold,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-1000 ATX 3.1,modular,Fully modular,https://seasonic.com/focus-gx-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-750 ATX 3.1 White,watts,750,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-750 ATX 3.1 White,form,ATX 3.1,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-750 ATX 3.1 White,rating,80+ Gold,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-750 ATX 3.1 White,modular,Fully modular,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-850 ATX 3.1 White,watts,850,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-850 ATX 3.1 White,form,ATX 3.1,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-850 ATX 3.1 White,rating,80+ Gold,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-850 ATX 3.1 White,modular,Fully modular,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-1000 ATX 3.1 White,watts,1000,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-1000 ATX 3.1 White,form,ATX 3.1,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-1000 ATX 3.1 White,rating,80+ Gold,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+psu,Seasonic,FOCUS GX-1000 ATX 3.1 White,modular,Fully modular,https://seasonic.com/focus-gx-white-atx-3/,manufacturer,2026-12-05
+case,Fractal Design,Meshify 3 Black Solid,gpuLength,349,https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-solid/,manufacturer,2026-12-05
+case,Fractal Design,Meshify 3 White RGB TG Clear Tint,gpuLength,349,https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-white-rgb-tg-clear-tint/,manufacturer,2026-12-05
+case,Fractal Design,Meshify 3 Black RGB TG Light Tint,gpuLength,349,https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-rgb-tg-light-tint/,manufacturer,2026-12-05
+case,Fractal Design,Meshify 3 XL Black Solid,gpuLength,512,https://www.fractal-design.com/products/cases/meshify-series/meshify-3-xl/meshify-3-xl-black-solid/,manufacturer,2026-12-05
+cpu,Intel,Core i5-2550K,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2550K,boost,3.8,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2550K,tdp,95,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2450P,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2450P,boost,3.5,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2450P,tdp,95,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2700K,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2700K,boost,3.9,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2700K,tdp,95,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2310,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2310,boost,3.2,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2310,tdp,95,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2405S,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2405S,boost,3.3,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2405S,tdp,65,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500T,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500T,boost,3.3,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500T,tdp,45,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600,boost,3.8,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600,tdp,95,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600S,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600S,boost,3.8,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600S,tdp,65,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2400S,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2400S,boost,3.3,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2400S,tdp,65,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500,boost,3.7,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500,tdp,95,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500S,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500S,boost,3.7,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500S,tdp,65,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2300,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2300,boost,3.1,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2300,tdp,95,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2400,cores,4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2400,boost,3.4,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2400,tdp,95,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i3-2102,cores,2,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i3-2102,tdp,65,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i3-2105,cores,2,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i3-2105,tdp,65,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2390T,cores,2,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2390T,boost,3.5,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2390T,tdp,35,https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600K,cores,4,https://www.intel.com/content/www/us/en/products/sku/52214/intel-core-i72600k-processor-8m-cache-up-to-3-80-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600K,threads,8,https://www.intel.com/content/www/us/en/products/sku/52214/intel-core-i72600k-processor-8m-cache-up-to-3-80-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600K,boost,3.8,https://www.intel.com/content/www/us/en/products/sku/52214/intel-core-i72600k-processor-8m-cache-up-to-3-80-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600K,tdp,95,https://www.intel.com/content/www/us/en/products/sku/52214/intel-core-i72600k-processor-8m-cache-up-to-3-80-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600K,socket,LGA1155,https://www.intel.com/content/www/us/en/products/sku/52214/intel-core-i72600k-processor-8m-cache-up-to-3-80-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-2600K,ramtype,DDR3,https://www.intel.com/content/www/us/en/products/sku/52214/intel-core-i72600k-processor-8m-cache-up-to-3-80-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500K,cores,4,https://www.intel.com/content/www/us/en/products/sku/52210/intel-core-i52500k-processor-6m-cache-up-to-3-70-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500K,threads,4,https://www.intel.com/content/www/us/en/products/sku/52210/intel-core-i52500k-processor-6m-cache-up-to-3-70-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500K,boost,3.7,https://www.intel.com/content/www/us/en/products/sku/52210/intel-core-i52500k-processor-6m-cache-up-to-3-70-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500K,tdp,95,https://www.intel.com/content/www/us/en/products/sku/52210/intel-core-i52500k-processor-6m-cache-up-to-3-70-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500K,socket,LGA1155,https://www.intel.com/content/www/us/en/products/sku/52210/intel-core-i52500k-processor-6m-cache-up-to-3-70-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i5-2500K,ramtype,DDR3,https://www.intel.com/content/www/us/en/products/sku/52210/intel-core-i52500k-processor-6m-cache-up-to-3-70-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-3770K,cores,4,https://www.intel.com/content/www/us/en/products/sku/65523/intel-core-i73770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-3770K,threads,8,https://www.intel.com/content/www/us/en/products/sku/65523/intel-core-i73770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-3770K,boost,3.9,https://www.intel.com/content/www/us/en/products/sku/65523/intel-core-i73770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-3770K,tdp,77,https://www.intel.com/content/www/us/en/products/sku/65523/intel-core-i73770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-3770K,socket,LGA1155,https://www.intel.com/content/www/us/en/products/sku/65523/intel-core-i73770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-3770K,ramtype,DDR3,https://www.intel.com/content/www/us/en/products/sku/65523/intel-core-i73770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-4770K,cores,4,https://www.intel.com/content/www/us/en/products/sku/75123/intel-core-i74770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-4770K,threads,8,https://www.intel.com/content/www/us/en/products/sku/75123/intel-core-i74770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-4770K,boost,3.9,https://www.intel.com/content/www/us/en/products/sku/75123/intel-core-i74770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-4770K,tdp,84,https://www.intel.com/content/www/us/en/products/sku/75123/intel-core-i74770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-4770K,socket,LGA1150,https://www.intel.com/content/www/us/en/products/sku/75123/intel-core-i74770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+cpu,Intel,Core i7-4770K,ramtype,DDR3,https://www.intel.com/content/www/us/en/products/sku/75123/intel-core-i74770k-processor-8m-cache-up-to-3-90-ghz/specifications.html,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 980 Ti,vram,6,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 980 Ti,watts,250,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 980 Ti,boostMHz,1075,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 980 Ti,recommendedPsu,600,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 980 Ti,gpuPowerPlugs,"1x6-pin, 1x8-pin",https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 980,vram,4,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 980,watts,165,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 980,boostMHz,1216,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 980,recommendedPsu,500,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 980,gpuPowerPlugs,2x6-pin,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 970,vram,4,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 970,watts,145,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 970,boostMHz,1178,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 970,recommendedPsu,500,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 970,gpuPowerPlugs,2x6-pin,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 960,vram,2,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 960,watts,120,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 960,boostMHz,1178,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 960,recommendedPsu,400,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 960,gpuPowerPlugs,1x6-pin,https://www.nvidia.com/en-in/geforce/900-series/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 680,vram,2,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-680/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 680,watts,195,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-680/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 680,boostMHz,1058,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-680/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 680,recommendedPsu,550,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-680/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 680,gpuPowerPlugs,2x6-pin,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-680/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 680,length,254,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-680/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 680,gpuSlots,2,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-680/specifications/,manufacturer archive,2026-12-05
+fan,Noctua,NF-P12,size,120,https://www.noctua.at/en/products/nf-p12/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P12,rpm,1300,https://www.noctua.at/en/products/nf-p12/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P12,air,54.33,https://www.noctua.at/en/products/nf-p12/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P12,noise,19.8,https://www.noctua.at/en/products/nf-p12/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P12,pressure,1.68,https://www.noctua.at/en/products/nf-p12/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P12,pwm,No,https://www.noctua.at/en/products/nf-p12/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-S12B FLX,size,120,https://www.noctua.at/en/products/nf-s12b-flx/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-S12B FLX,rpm,1200,https://www.noctua.at/en/products/nf-s12b-flx/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-S12B FLX,air,59.21,https://www.noctua.at/en/products/nf-s12b-flx/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-S12B FLX,noise,18.1,https://www.noctua.at/en/products/nf-s12b-flx/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-S12B FLX,pressure,1.31,https://www.noctua.at/en/products/nf-s12b-flx/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-S12B FLX,pwm,No,https://www.noctua.at/en/products/nf-s12b-flx/specifications,manufacturer archive,2026-12-05
+motherboard,MSI,Z97 GAMING 5,socket,LGA1150,https://www.msi.com/Motherboard/Z97-GAMING-5/Specification,manufacturer archive,2026-12-05
+motherboard,MSI,Z97 GAMING 5,ramtype,DDR3,https://www.msi.com/Motherboard/Z97-GAMING-5/Specification,manufacturer archive,2026-12-05
+motherboard,MSI,Z97 GAMING 5,slots,4,https://www.msi.com/Motherboard/Z97-GAMING-5/Specification,manufacturer archive,2026-12-05
+motherboard,MSI,Z97 GAMING 5,maxram,32,https://www.msi.com/Motherboard/Z97-GAMING-5/Specification,manufacturer archive,2026-12-05
+motherboard,MSI,Z97 GAMING 5,chipset,Z97,https://www.msi.com/Motherboard/Z97-GAMING-5/Specification,manufacturer archive,2026-12-05
+motherboard,MSI,Z97 GAMING 5,m2,1,https://www.msi.com/Motherboard/Z97-GAMING-5/Specification,manufacturer archive,2026-12-05
+motherboard,MSI,Z97 GAMING 5,sata,6,https://www.msi.com/Motherboard/Z97-GAMING-5/Specification,manufacturer archive,2026-12-05
+motherboard,MSI,Z97 GAMING 5,ramSpeedMax,3300,https://www.msi.com/Motherboard/Z97-GAMING-5/Specification,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3BK2/4G,capacity,4,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3BK2%2F4G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3BK2/4G,moduleCount,2,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3BK2%2F4G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3BK2/4G,cl,9,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3BK2%2F4G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3BK2/4G,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3BK2%2F4G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3BK2/4G,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3BK2%2F4G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3BK2/4G,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3BK2%2F4G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK3/12GX,capacity,12,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK3%2F12GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK3/12GX,moduleCount,3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK3%2F12GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK3/12GX,cl,9,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK3%2F12GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK3/12GX,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK3%2F12GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK3/12GX,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK3%2F12GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK3/12GX,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK3%2F12GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK6/24GX,capacity,24,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK6%2F24GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK6/24GX,moduleCount,6,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK6%2F24GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK6/24GX,cl,9,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK6%2F24GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK6/24GX,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK6%2F24GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK6/24GX,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK6%2F24GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1BK6/24GX,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK6%2F24GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/8GX,capacity,8,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/8GX,moduleCount,2,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/8GX,cl,9,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/8GX,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/8GX,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/8GX,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C8D3T1K2/4GX,capacity,4,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C8D3T1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C8D3T1K2/4GX,moduleCount,2,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C8D3T1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C8D3T1K2/4GX,cl,8,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C8D3T1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C8D3T1K2/4GX,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C8D3T1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C8D3T1K2/4GX,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C8D3T1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C8D3T1K2/4GX,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C8D3T1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9AD3B1/2G,capacity,2,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9AD3B1%2F2G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9AD3B1/2G,moduleCount,1,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9AD3B1%2F2G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9AD3B1/2G,cl,9,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9AD3B1%2F2G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9AD3B1/2G,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9AD3B1%2F2G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9AD3B1/2G,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9AD3B1%2F2G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9AD3B1/2G,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9AD3B1%2F2G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1K2/8GX,capacity,8,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1K2/8GX,moduleCount,2,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1K2/8GX,cl,9,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1K2/8GX,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1K2/8GX,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3T1K2/8GX,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1K2%2F8GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C7D3X1K2/4GX,capacity,4,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C7D3X1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C7D3X1K2/4GX,moduleCount,2,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C7D3X1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C7D3X1K2/4GX,cl,7,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C7D3X1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C7D3X1K2/4GX,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C7D3X1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C7D3X1K2/4GX,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C7D3X1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C7D3X1K2/4GX,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C7D3X1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3P1K2/8G,capacity,8,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3P1K2%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3P1K2/8G,moduleCount,2,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3P1K2%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3P1K2/8G,cl,9,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3P1K2%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3P1K2/8G,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3P1K2%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3P1K2/8G,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3P1K2%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3P1K2/8G,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3P1K2%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3K8/32GX,capacity,32,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3K8%2F32GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3K8/32GX,moduleCount,8,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3K8%2F32GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3K8/32GX,cl,9,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3K8%2F32GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3K8/32GX,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3K8%2F32GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3K8/32GX,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3K8%2F32GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3K8/32GX,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3K8%2F32GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/4GX,capacity,4,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/4GX,moduleCount,2,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/4GX,cl,9,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/4GX,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/4GX,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C9D3B1K2/4GX,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F4GX,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C10D3B1/8G,capacity,8,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C10D3B1%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C10D3B1/8G,moduleCount,1,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C10D3B1%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C10D3B1/8G,cl,10,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C10D3B1%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C10D3B1/8G,speed,1600,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C10D3B1%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C10D3B1/8G,ramtype,DDR3,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C10D3B1%2F8G,manufacturer archive,2026-12-05
+ram,Kingston,HyperX KHX1600C10D3B1/8G,ramForm,DIMM,https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C10D3B1%2F8G,manufacturer archive,2026-12-05
+psu,Seasonic,S12II 620W,watts,620,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,S12II 520W,watts,520,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,S12II 430W,watts,430,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,S12II 350W,watts,350,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,M12II EVO 850W,watts,850,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,M12II EVO 750W,watts,750,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,M12II EVO 620W,watts,620,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,M12II EVO 520W,watts,520,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS GOLD 750W,watts,750,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS GOLD 650W,watts,650,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS GOLD 550W,watts,550,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS GOLD 450W,watts,450,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS PLUS GOLD 1000W,watts,1000,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS PLUS GOLD 850W,watts,850,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS PLUS GOLD 750W,watts,750,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS PLUS GOLD 650W,watts,650,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS PLUS GOLD 550W,watts,550,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS PLUS PLATINUM 850W,watts,850,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS PLUS PLATINUM 750W,watts,750,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS PLUS PLATINUM 650W,watts,650,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,FOCUS PLUS PLATINUM 550W,watts,550,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME ULTRA TITANIUM 1000W,watts,1000,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME ULTRA TITANIUM 850W,watts,850,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME ULTRA TITANIUM 750W,watts,750,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME ULTRA TITANIUM 650W,watts,650,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME ULTRA PLATINUM 1000W,watts,1000,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME ULTRA PLATINUM 850W,watts,850,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME ULTRA PLATINUM 750W,watts,750,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME ULTRA PLATINUM 650W,watts,650,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME ULTRA PLATINUM 550W,watts,550,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME GOLD 1000W,watts,1000,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME GOLD 850W,watts,850,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME GOLD 750W,watts,750,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME GOLD 650W,watts,650,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PRIME GOLD 550W,watts,550,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PLATINUM SERIES 1200W,watts,1200,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PLATINUM SERIES 1050W,watts,1050,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PLATINUM SERIES 860W,watts,860,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PLATINUM SERIES 760W,watts,760,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+psu,Seasonic,PLATINUM SERIES 660W,watts,660,https://seasonic.com/discontinued-products/,manufacturer archive,2026-12-05
+case,Fractal Design,Define R5 Black,boardSupport,"ATX, mATX, ITX",https://www.fractal-design.com/products/cases/define-series/define-r5/define-r5-black/,manufacturer archive,2026-12-05
+case,Fractal Design,Define R5 Black,psuSupport,ATX,https://www.fractal-design.com/products/cases/define-series/define-r5/define-r5-black/,manufacturer archive,2026-12-05
+case,Fractal Design,Define R5 Black,coolerHeight,180,https://www.fractal-design.com/products/cases/define-series/define-r5/define-r5-black/,manufacturer archive,2026-12-05
+case,Fractal Design,Define R5 Black,fanSupport,"120, 140",https://www.fractal-design.com/products/cases/define-series/define-r5/define-r5-black/,manufacturer archive,2026-12-05
+ssd,Samsung,850 EVO 250GB,capacity,0.25,https://www.samsung.com/sec/support/model/MZ-75E250BW/,manufacturer archive,2026-12-05
+ssd,Samsung,850 EVO 250GB,read,540,https://www.samsung.com/sec/support/model/MZ-75E250BW/,manufacturer archive,2026-12-05
+ssd,Samsung,850 EVO 1TB,capacity,1,https://www.samsung.com/sec/support/model/MZ-75E1T0BW/,manufacturer archive,2026-12-05
+ssd,Samsung,850 EVO 1TB,read,540,https://www.samsung.com/sec/support/model/MZ-75E1T0BW/,manufacturer archive,2026-12-05
+ssd,Samsung,850 EVO 500GB M.2,capacity,0.5,https://www.samsung.com/sec/support/model/MZ-N5E500BW/,manufacturer archive,2026-12-05
+ssd,Samsung,850 EVO 500GB M.2,read,540,https://www.samsung.com/sec/support/model/MZ-N5E500BW/,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600X,cores,6,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600X,threads,12,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600X,boost,4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600X,tdp,95,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600X,socket,AM4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600X,ramtype,DDR4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600,cores,6,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600,threads,12,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600,boost,3.6,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600,tdp,65,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600,socket,AM4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1600,ramtype,DDR4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1500X,cores,4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1500X,threads,8,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1500X,boost,3.7,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1500X,tdp,65,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1500X,socket,AM4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1500X,ramtype,DDR4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1400,cores,4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1400,threads,8,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1400,boost,3.4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1400,tdp,65,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1400,socket,AM4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+cpu,AMD,Ryzen 5 1400,ramtype,DDR4,https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 780,vram,3,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-780/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 780,watts,250,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-780/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 780,boostMHz,900,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-780/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 780,recommendedPsu,600,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-780/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 780,gpuPowerPlugs,"1x8-pin, 1x6-pin",https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-780/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 780,length,266.7,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-780/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 780,gpuSlots,2,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-780/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 770,vram,2,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-770/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 770,watts,230,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-770/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 770,boostMHz,1085,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-770/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 770,recommendedPsu,600,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-770/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 770,gpuPowerPlugs,"1x8-pin, 1x6-pin",https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-770/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 770,length,266.7,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-770/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 770,gpuSlots,2,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-770/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 760,vram,2,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-760/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 760,watts,170,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-760/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 760,boostMHz,1033,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-760/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 760,recommendedPsu,500,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-760/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 760,gpuPowerPlugs,2x6-pin,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-760/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 760,length,241.3,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-760/specifications/,manufacturer archive,2026-12-05
+gpu,NVIDIA,GTX 760,gpuSlots,2,https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-760/specifications/,manufacturer archive,2026-12-05
+fan,Noctua,NF-B9,size,92,https://www.noctua.at/en/products/nf-b9/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-B9,rpm,1600,https://www.noctua.at/en/products/nf-b9/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-B9,air,37.85,https://www.noctua.at/en/products/nf-b9/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-B9,noise,17.6,https://www.noctua.at/en/products/nf-b9/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-B9,pressure,1.61,https://www.noctua.at/en/products/nf-b9/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-B9,pwm,No,https://www.noctua.at/en/products/nf-b9/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P14 FLX,size,140,https://www.noctua.at/en/products/nf-p14-flx/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P14 FLX,rpm,1200,https://www.noctua.at/en/products/nf-p14-flx/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P14 FLX,air,64.92,https://www.noctua.at/en/products/nf-p14-flx/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P14 FLX,noise,19.6,https://www.noctua.at/en/products/nf-p14-flx/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P14 FLX,pressure,1.29,https://www.noctua.at/en/products/nf-p14-flx/specifications,manufacturer archive,2026-12-05
+fan,Noctua,NF-P14 FLX,pwm,No,https://www.noctua.at/en/products/nf-p14-flx/specifications,manufacturer archive,2026-12-05
+motherboard,MSI,970 GAMING,socket,AM3+,https://www.msi.com/Motherboard/970-GAMING/Specification,manufacturer archive,2026-12-05
+motherboard,MSI,970 GAMING,ramtype,DDR3,https://www.msi.com/Motherboard/970-GAMING/Specification,manufacturer archive,2026-12-05
+motherboard,MSI,970 GAMING,slots,4,https://www.msi.com/Motherboard/970-GAMING/Specification,manufacturer archive,2026-12-05
+motherboard,MSI,970 GAMING,maxram,32,https://www.msi.com/Motherboard/970-GAMING/Specification,manufacturer archive,2026-12-05

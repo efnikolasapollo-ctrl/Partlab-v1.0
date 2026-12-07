@@ -1,0 +1,1325 @@
+[
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2550K",
+    "fields": {
+      "cores": 4,
+      "boost": 3.8,
+      "tdp": 95
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2450P",
+    "fields": {
+      "cores": 4,
+      "boost": 3.5,
+      "tdp": 95
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i7-2700K",
+    "fields": {
+      "cores": 4,
+      "boost": 3.9,
+      "tdp": 95
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2310",
+    "fields": {
+      "cores": 4,
+      "boost": 3.2,
+      "tdp": 95
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2405S",
+    "fields": {
+      "cores": 4,
+      "boost": 3.3,
+      "tdp": 65
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2500T",
+    "fields": {
+      "cores": 4,
+      "boost": 3.3,
+      "tdp": 45
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i7-2600",
+    "fields": {
+      "cores": 4,
+      "boost": 3.8,
+      "tdp": 95
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i7-2600S",
+    "fields": {
+      "cores": 4,
+      "boost": 3.8,
+      "tdp": 65
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2400S",
+    "fields": {
+      "cores": 4,
+      "boost": 3.3,
+      "tdp": 65
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2500",
+    "fields": {
+      "cores": 4,
+      "boost": 3.7,
+      "tdp": 95
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2500S",
+    "fields": {
+      "cores": 4,
+      "boost": 3.7,
+      "tdp": 65
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2300",
+    "fields": {
+      "cores": 4,
+      "boost": 3.1,
+      "tdp": 95
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2400",
+    "fields": {
+      "cores": 4,
+      "boost": 3.4,
+      "tdp": 95
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i3-2102",
+    "fields": {
+      "cores": 2,
+      "boost": null,
+      "tdp": 65
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i3-2105",
+    "fields": {
+      "cores": 2,
+      "boost": null,
+      "tdp": 65
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2390T",
+    "fields": {
+      "cores": 2,
+      "boost": 3.5,
+      "tdp": 35
+    },
+    "url": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/ark/products/codename/29900/products-formerly-sandy-bridge.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i7-2600K",
+    "fields": {
+      "cores": 4,
+      "threads": 8,
+      "boost": 3.8,
+      "tdp": 95,
+      "socket": "LGA1155",
+      "ramtype": "DDR3"
+    },
+    "url": "https://www.intel.com/content/www/us/en/products/sku/52214/intel-core-i72600k-processor-8m-cache-up-to-3-80-ghz/specifications.html",
+    "status": "discontinued",
+    "statusurl": "https://www.intel.com/content/www/us/en/products/sku/52214/intel-core-i72600k-processor-8m-cache-up-to-3-80-ghz/specifications.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i5-2500K",
+    "fields": {
+      "cores": 4,
+      "threads": 4,
+      "boost": 3.7,
+      "tdp": 95,
+      "socket": "LGA1155",
+      "ramtype": "DDR3"
+    },
+    "url": "https://www.intel.com/content/www/us/en/products/sku/52210/intel-core-i52500k-processor-6m-cache-up-to-3-70-ghz/specifications.html",
+    "status": "discontinued",
+    "statusurl": "https://www.intel.com/content/www/us/en/products/sku/52210/intel-core-i52500k-processor-6m-cache-up-to-3-70-ghz/specifications.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i7-3770K",
+    "fields": {
+      "cores": 4,
+      "threads": 8,
+      "boost": 3.9,
+      "tdp": 77,
+      "socket": "LGA1155",
+      "ramtype": "DDR3"
+    },
+    "url": "https://www.intel.com/content/www/us/en/products/sku/65523/intel-core-i73770k-processor-8m-cache-up-to-3-90-ghz/specifications.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/products/sku/65523/intel-core-i73770k-processor-8m-cache-up-to-3-90-ghz/specifications.html"
+  },
+  {
+    "cat": "cpu",
+    "brand": "Intel",
+    "name": "Core i7-4770K",
+    "fields": {
+      "cores": 4,
+      "threads": 8,
+      "boost": 3.9,
+      "tdp": 84,
+      "socket": "LGA1150",
+      "ramtype": "DDR3"
+    },
+    "url": "https://www.intel.com/content/www/us/en/products/sku/75123/intel-core-i74770k-processor-8m-cache-up-to-3-90-ghz/specifications.html",
+    "status": "historical",
+    "statusurl": "https://www.intel.com/content/www/us/en/products/sku/75123/intel-core-i74770k-processor-8m-cache-up-to-3-90-ghz/specifications.html"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 980 Ti",
+    "fields": {
+      "vram": 6,
+      "watts": 250,
+      "boostMHz": 1075,
+      "recommendedPsu": 600,
+      "gpuPowerPlugs": "1x6-pin, 1x8-pin"
+    },
+    "url": "https://www.nvidia.com/en-in/geforce/900-series/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-in/geforce/900-series/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 980",
+    "fields": {
+      "vram": 4,
+      "watts": 165,
+      "boostMHz": 1216,
+      "recommendedPsu": 500,
+      "gpuPowerPlugs": "2x6-pin"
+    },
+    "url": "https://www.nvidia.com/en-in/geforce/900-series/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-in/geforce/900-series/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 970",
+    "fields": {
+      "vram": 4,
+      "watts": 145,
+      "boostMHz": 1178,
+      "recommendedPsu": 500,
+      "gpuPowerPlugs": "2x6-pin"
+    },
+    "url": "https://www.nvidia.com/en-in/geforce/900-series/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-in/geforce/900-series/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 960",
+    "fields": {
+      "vram": 2,
+      "watts": 120,
+      "boostMHz": 1178,
+      "recommendedPsu": 400,
+      "gpuPowerPlugs": "1x6-pin"
+    },
+    "url": "https://www.nvidia.com/en-in/geforce/900-series/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-in/geforce/900-series/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 680",
+    "fields": {
+      "vram": 2,
+      "watts": 195,
+      "boostMHz": 1058,
+      "recommendedPsu": 550,
+      "gpuPowerPlugs": "2x6-pin",
+      "length": 254,
+      "gpuSlots": 2
+    },
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-680/specifications/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-680/specifications/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "AMD",
+    "name": "Radeon HD 7970",
+    "fields": {},
+    "url": "https://www.amd.com/en/support/downloads/previous-drivers.html/graphics/radeon-hd/radeon-hd-7000-series/amd-radeon-hd-7970.html",
+    "status": "historical",
+    "statusurl": "https://www.amd.com/en/support/downloads/previous-drivers.html/graphics/radeon-hd/radeon-hd-7000-series/amd-radeon-hd-7970.html"
+  },
+  {
+    "cat": "fan",
+    "brand": "Noctua",
+    "name": "NF-P12",
+    "fields": {
+      "size": 120,
+      "rpm": 1300,
+      "air": 54.33,
+      "noise": 19.8,
+      "pressure": 1.68,
+      "pwm": "No"
+    },
+    "url": "https://www.noctua.at/en/products/nf-p12/specifications",
+    "status": "discontinued",
+    "statusurl": "https://www.noctua.at/en/products/nf-p12/specifications"
+  },
+  {
+    "cat": "fan",
+    "brand": "Noctua",
+    "name": "NF-S12B FLX",
+    "fields": {
+      "size": 120,
+      "rpm": 1200,
+      "air": 59.21,
+      "noise": 18.1,
+      "pressure": 1.31,
+      "pwm": "No"
+    },
+    "url": "https://www.noctua.at/en/products/nf-s12b-flx/specifications",
+    "status": "discontinued",
+    "statusurl": "https://www.noctua.at/en/products/nf-s12b-flx/specifications"
+  },
+  {
+    "cat": "motherboard",
+    "brand": "MSI",
+    "name": "Z97 GAMING 5",
+    "fields": {
+      "socket": "LGA1150",
+      "ramtype": "DDR3",
+      "slots": 4,
+      "maxram": 32,
+      "chipset": "Z97",
+      "m2": 1,
+      "sata": 6,
+      "ramSpeedMax": 3300
+    },
+    "url": "https://www.msi.com/Motherboard/Z97-GAMING-5/Specification",
+    "status": "historical",
+    "statusurl": "https://www.msi.com/Motherboard/Z97-GAMING-5/Specification"
+  },
+  {
+    "cat": "motherboard",
+    "brand": "ASUS",
+    "name": "P8Z77-V",
+    "fields": {},
+    "url": "https://www.asus.com/supportonly/p8z77-v/helpdesk_cpu/",
+    "status": "historical",
+    "statusurl": "https://www.asus.com/supportonly/p8z77-v/helpdesk_cpu/"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C9D3BK2/4G",
+    "fields": {
+      "capacity": 4,
+      "moduleCount": 2,
+      "cl": 9,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3BK2%2F4G",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3BK2%2F4G"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C9D3T1BK3/12GX",
+    "fields": {
+      "capacity": 12,
+      "moduleCount": 3,
+      "cl": 9,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK3%2F12GX",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK3%2F12GX"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C9D3T1BK6/24GX",
+    "fields": {
+      "capacity": 24,
+      "moduleCount": 6,
+      "cl": 9,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK6%2F24GX",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1BK6%2F24GX"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C9D3B1K2/8GX",
+    "fields": {
+      "capacity": 8,
+      "moduleCount": 2,
+      "cl": 9,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F8GX",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F8GX"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C8D3T1K2/4GX",
+    "fields": {
+      "capacity": 4,
+      "moduleCount": 2,
+      "cl": 8,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C8D3T1K2%2F4GX",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C8D3T1K2%2F4GX"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C9AD3B1/2G",
+    "fields": {
+      "capacity": 2,
+      "moduleCount": 1,
+      "cl": 9,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9AD3B1%2F2G",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9AD3B1%2F2G"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C9D3T1K2/8GX",
+    "fields": {
+      "capacity": 8,
+      "moduleCount": 2,
+      "cl": 9,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1K2%2F8GX",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3T1K2%2F8GX"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C7D3X1K2/4GX",
+    "fields": {
+      "capacity": 4,
+      "moduleCount": 2,
+      "cl": 7,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C7D3X1K2%2F4GX",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C7D3X1K2%2F4GX"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C9D3P1K2/8G",
+    "fields": {
+      "capacity": 8,
+      "moduleCount": 2,
+      "cl": 9,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3P1K2%2F8G",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3P1K2%2F8G"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C9D3K8/32GX",
+    "fields": {
+      "capacity": 32,
+      "moduleCount": 8,
+      "cl": 9,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3K8%2F32GX",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3K8%2F32GX"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C9D3B1K2/4GX",
+    "fields": {
+      "capacity": 4,
+      "moduleCount": 2,
+      "cl": 9,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F4GX",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C9D3B1K2%2F4GX"
+  },
+  {
+    "cat": "ram",
+    "brand": "Kingston",
+    "name": "HyperX KHX1600C10D3B1/8G",
+    "fields": {
+      "capacity": 8,
+      "moduleCount": 1,
+      "cl": 10,
+      "speed": 1600,
+      "ramtype": "DDR3",
+      "ramForm": "DIMM"
+    },
+    "url": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C10D3B1%2F8G",
+    "status": "discontinued",
+    "statusurl": "https://www.kingston.com/en/memory/search/discontinuedmodels?partid=KHX1600C10D3B1%2F8G"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "S12II 620W",
+    "fields": {
+      "watts": 620
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "S12II 520W",
+    "fields": {
+      "watts": 520
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "S12II 430W",
+    "fields": {
+      "watts": 430
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "S12II 350W",
+    "fields": {
+      "watts": 350
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "M12II EVO 850W",
+    "fields": {
+      "watts": 850
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "M12II EVO 750W",
+    "fields": {
+      "watts": 750
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "M12II EVO 620W",
+    "fields": {
+      "watts": 620
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "M12II EVO 520W",
+    "fields": {
+      "watts": 520
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS GOLD 750W",
+    "fields": {
+      "watts": 750
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS GOLD 650W",
+    "fields": {
+      "watts": 650
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS GOLD 550W",
+    "fields": {
+      "watts": 550
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS GOLD 450W",
+    "fields": {
+      "watts": 450
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS PLUS GOLD 1000W",
+    "fields": {
+      "watts": 1000
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS PLUS GOLD 850W",
+    "fields": {
+      "watts": 850
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS PLUS GOLD 750W",
+    "fields": {
+      "watts": 750
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS PLUS GOLD 650W",
+    "fields": {
+      "watts": 650
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS PLUS GOLD 550W",
+    "fields": {
+      "watts": 550
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS PLUS PLATINUM 850W",
+    "fields": {
+      "watts": 850
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS PLUS PLATINUM 750W",
+    "fields": {
+      "watts": 750
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS PLUS PLATINUM 650W",
+    "fields": {
+      "watts": 650
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "FOCUS PLUS PLATINUM 550W",
+    "fields": {
+      "watts": 550
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME ULTRA TITANIUM 1000W",
+    "fields": {
+      "watts": 1000
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME ULTRA TITANIUM 850W",
+    "fields": {
+      "watts": 850
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME ULTRA TITANIUM 750W",
+    "fields": {
+      "watts": 750
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME ULTRA TITANIUM 650W",
+    "fields": {
+      "watts": 650
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME ULTRA PLATINUM 1000W",
+    "fields": {
+      "watts": 1000
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME ULTRA PLATINUM 850W",
+    "fields": {
+      "watts": 850
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME ULTRA PLATINUM 750W",
+    "fields": {
+      "watts": 750
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME ULTRA PLATINUM 650W",
+    "fields": {
+      "watts": 650
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME ULTRA PLATINUM 550W",
+    "fields": {
+      "watts": 550
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME GOLD 1000W",
+    "fields": {
+      "watts": 1000
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME GOLD 850W",
+    "fields": {
+      "watts": 850
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME GOLD 750W",
+    "fields": {
+      "watts": 750
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME GOLD 650W",
+    "fields": {
+      "watts": 650
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PRIME GOLD 550W",
+    "fields": {
+      "watts": 550
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PLATINUM SERIES 1200W",
+    "fields": {
+      "watts": 1200
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PLATINUM SERIES 1050W",
+    "fields": {
+      "watts": 1050
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PLATINUM SERIES 860W",
+    "fields": {
+      "watts": 860
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PLATINUM SERIES 760W",
+    "fields": {
+      "watts": 760
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "psu",
+    "brand": "Seasonic",
+    "name": "PLATINUM SERIES 660W",
+    "fields": {
+      "watts": 660
+    },
+    "url": "https://seasonic.com/discontinued-products/",
+    "status": "discontinued",
+    "statusurl": "https://seasonic.com/discontinued-products/"
+  },
+  {
+    "cat": "case",
+    "brand": "Fractal Design",
+    "name": "Define R5 Black",
+    "fields": {
+      "boardSupport": "ATX, mATX, ITX",
+      "psuSupport": "ATX",
+      "coolerHeight": 180,
+      "fanSupport": "120, 140"
+    },
+    "url": "https://www.fractal-design.com/products/cases/define-series/define-r5/define-r5-black/",
+    "status": "historical",
+    "statusurl": "https://www.fractal-design.com/products/cases/define-series/define-r5/define-r5-black/"
+  },
+  {
+    "cat": "ssd",
+    "brand": "Samsung",
+    "name": "850 EVO 250GB",
+    "fields": {
+      "capacity": 0.25,
+      "read": 540
+    },
+    "url": "https://www.samsung.com/sec/support/model/MZ-75E250BW/",
+    "status": "historical",
+    "statusurl": "https://www.samsung.com/sec/support/model/MZ-75E250BW/"
+  },
+  {
+    "cat": "ssd",
+    "brand": "Samsung",
+    "name": "850 EVO 1TB",
+    "fields": {
+      "capacity": 1,
+      "read": 540
+    },
+    "url": "https://www.samsung.com/sec/support/model/MZ-75E1T0BW/",
+    "status": "historical",
+    "statusurl": "https://www.samsung.com/sec/support/model/MZ-75E1T0BW/"
+  },
+  {
+    "cat": "ssd",
+    "brand": "Samsung",
+    "name": "850 EVO 500GB M.2",
+    "fields": {
+      "capacity": 0.5,
+      "read": 540
+    },
+    "url": "https://www.samsung.com/sec/support/model/MZ-N5E500BW/",
+    "status": "historical",
+    "statusurl": "https://www.samsung.com/sec/support/model/MZ-N5E500BW/"
+  },
+  {
+    "cat": "cpu",
+    "brand": "AMD",
+    "name": "Ryzen 5 1600X",
+    "fields": {
+      "cores": 6,
+      "threads": 12,
+      "boost": 4,
+      "tdp": 95,
+      "socket": "AM4",
+      "ramtype": "DDR4"
+    },
+    "url": "https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide",
+    "status": "historical",
+    "statusurl": "https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide"
+  },
+  {
+    "cat": "cpu",
+    "brand": "AMD",
+    "name": "Ryzen 5 1600",
+    "fields": {
+      "cores": 6,
+      "threads": 12,
+      "boost": 3.6,
+      "tdp": 65,
+      "socket": "AM4",
+      "ramtype": "DDR4"
+    },
+    "url": "https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide",
+    "status": "historical",
+    "statusurl": "https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide"
+  },
+  {
+    "cat": "cpu",
+    "brand": "AMD",
+    "name": "Ryzen 5 1500X",
+    "fields": {
+      "cores": 4,
+      "threads": 8,
+      "boost": 3.7,
+      "tdp": 65,
+      "socket": "AM4",
+      "ramtype": "DDR4"
+    },
+    "url": "https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide",
+    "status": "historical",
+    "statusurl": "https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide"
+  },
+  {
+    "cat": "cpu",
+    "brand": "AMD",
+    "name": "Ryzen 5 1400",
+    "fields": {
+      "cores": 4,
+      "threads": 8,
+      "boost": 3.4,
+      "tdp": 65,
+      "socket": "AM4",
+      "ramtype": "DDR4"
+    },
+    "url": "https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide",
+    "status": "historical",
+    "statusurl": "https://ir.amd.com/news-events/press-releases/detail/756/amd-ryzen-5-cpus-to-power-performance-desktop-pcs-starting-april-11-worldwide"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 780",
+    "fields": {
+      "vram": 3,
+      "watts": 250,
+      "boostMHz": 900,
+      "recommendedPsu": 600,
+      "gpuPowerPlugs": "1x8-pin, 1x6-pin",
+      "length": 266.7,
+      "gpuSlots": 2
+    },
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-780/specifications/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-780/specifications/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 770",
+    "fields": {
+      "vram": 2,
+      "watts": 230,
+      "boostMHz": 1085,
+      "recommendedPsu": 600,
+      "gpuPowerPlugs": "1x8-pin, 1x6-pin",
+      "length": 266.7,
+      "gpuSlots": 2
+    },
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-770/specifications/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-770/specifications/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 760",
+    "fields": {
+      "vram": 2,
+      "watts": 170,
+      "boostMHz": 1033,
+      "recommendedPsu": 500,
+      "gpuPowerPlugs": "2x6-pin",
+      "length": 241.3,
+      "gpuSlots": 2
+    },
+    "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-760/specifications/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/graphics-cards/geforce-gtx-760/specifications/"
+  },
+  {
+    "cat": "fan",
+    "brand": "Noctua",
+    "name": "NF-B9",
+    "fields": {
+      "size": 92,
+      "rpm": 1600,
+      "air": 37.85,
+      "noise": 17.6,
+      "pressure": 1.61,
+      "pwm": "No"
+    },
+    "url": "https://www.noctua.at/en/products/nf-b9/specifications",
+    "status": "discontinued",
+    "statusurl": "https://www.noctua.at/en/products/nf-b9/specifications"
+  },
+  {
+    "cat": "fan",
+    "brand": "Noctua",
+    "name": "NF-P14 FLX",
+    "fields": {
+      "size": 140,
+      "rpm": 1200,
+      "air": 64.92,
+      "noise": 19.6,
+      "pressure": 1.29,
+      "pwm": "No"
+    },
+    "url": "https://www.noctua.at/en/products/nf-p14-flx/specifications",
+    "status": "discontinued",
+    "statusurl": "https://www.noctua.at/en/products/nf-p14-flx/specifications"
+  },
+  {
+    "cat": "motherboard",
+    "brand": "MSI",
+    "name": "970 GAMING",
+    "fields": {
+      "socket": "AM3+",
+      "ramtype": "DDR3",
+      "slots": 4,
+      "maxram": 32
+    },
+    "url": "https://www.msi.com/Motherboard/970-GAMING/Specification",
+    "status": "historical",
+    "statusurl": "https://www.msi.com/Motherboard/970-GAMING/Specification"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 1080 Ti",
+    "fields": {},
+    "url": "https://www.nvidia.com/en-us/geforce/products/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/products/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 1080",
+    "fields": {},
+    "url": "https://www.nvidia.com/en-us/geforce/products/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/products/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 1070 Ti",
+    "fields": {},
+    "url": "https://www.nvidia.com/en-us/geforce/products/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/products/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 1070",
+    "fields": {},
+    "url": "https://www.nvidia.com/en-us/geforce/products/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/products/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 1060",
+    "fields": {},
+    "url": "https://www.nvidia.com/en-us/geforce/products/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/products/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "GTX 1050",
+    "fields": {},
+    "url": "https://www.nvidia.com/en-us/geforce/products/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/products/"
+  },
+  {
+    "cat": "gpu",
+    "brand": "NVIDIA",
+    "name": "Titan Xp",
+    "fields": {},
+    "url": "https://www.nvidia.com/en-us/geforce/products/",
+    "status": "historical",
+    "statusurl": "https://www.nvidia.com/en-us/geforce/products/"
+  }
+]
